@@ -13,7 +13,7 @@ nix run .#qwen-code
 ## Notes
 
 - The package is upstream's prebuilt bundle: `meta.sourceProvenance` is `binaryNativeCode`, and there is no source build to inspect. `x86_64-darwin` is not published.
-- The bundle carries its own Node runtime and `ripgrep`, so the package needs nothing from the host.
+- The bundle carries its own Node runtime; ripgrep is added from nixpkgs.
 - Model provider entries accept `apiKeyFile` as an alternative to `envKey`: an absolute path whose contents are used as that model's API key, in place of the named environment variable.
 
 See [LICENSE.md](LICENSE.md) for licensing and copyright, and [NOTICE.md](NOTICE.md) for the terms of upstream and distributed artifacts.
